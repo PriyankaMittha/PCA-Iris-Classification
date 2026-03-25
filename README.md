@@ -72,7 +72,7 @@ jupyter notebook
 ```
 ---
 
-📷 Results
+## 📷 Results
 Reduced dataset from 4 dimensions to 2 principal components
 Maintained maximum variance
 Improved visualization of class separation
@@ -85,13 +85,15 @@ Deploy using Streamlit
 
 ---
 
-📧 Contact
+## 📧 Contact
 
 Priyanka Mittha
 
 GitHub: https://github.com/PriyankaMittha
+
 LinkedIn: https://www.linkedin.com/in/priyanka-mittha
-Email: priyankamittha1609@gmail.com
+
+Email: mitthapriyanka16@gmail.com
 
 ---
 
